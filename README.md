@@ -2,6 +2,8 @@
 
 Статический сайт для GitHub Pages. Задания, словарь и локальные сохранения не зависят от ChatGPT. Облачное сохранение использует Supabase Auth + PostgreSQL с RLS.
 
+Опубликованный сайт: https://q31x.github.io/english-practice/
+
 ## Уже настроено в этой копии
 
 Бесплатный проект Supabase `english-practice` создан, миграция применена, публичный URL и publishable-ключ внесены в `dist/config.js`. Панель проекта: https://supabase.com/dashboard/project/wdxbzsnixrudsitpqfnn
